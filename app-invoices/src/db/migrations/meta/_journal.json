@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1748992751934,
+      "tag": "0000_worried_sunfire",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1749340800000,
+      "tag": "0001_invoice_fields",
+      "breakpoints": true
+    }
+  ]
+}
